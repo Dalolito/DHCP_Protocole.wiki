@@ -53,23 +53,23 @@ Desafíos y Limitaciones de DHCP
 
 ## Mensajes Clave en DHCP
 
-### DHCPDISCOVER
+**DHCPDISCOVER**
 
 - Primer mensaje enviado por el cliente al servidor para descubrir servidores DHCP.
 
-### DHCPOFFER
+**DHCPOFFER**
 
 - Respuesta del servidor al cliente con una oferta de dirección IP.
 
-### DHCPREQUEST
+**DHCPREQUEST**
 
 - Solicitud formal del cliente aceptando la oferta de IP realizada por el servidor.
 
-### DHCPACK
+**DHCPACK**
 
 - Confirmación del servidor de que el cliente puede usar la IP asignada.
 
-### DHCPRELEASE
+**DHCPRELEASE**
 
 - Mensaje del cliente liberando la dirección IP cuando ya no la necesita o va a desconectarse.
 
