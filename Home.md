@@ -1,1 +1,1 @@
-Welcome to the DHCP_Protocole wiki!
+DHCP_Protocole wiki!
