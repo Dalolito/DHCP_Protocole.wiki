@@ -16,19 +16,19 @@ El objetivo principal del protocolo DHCP es:
 
 El protocolo DHCP sigue un ciclo de cuatro fases para que el cliente obtenga una dirección IP y otros parámetros de configuración de red. Estas fases son:
 
-**1. DHCPDISCOVER:**
+### **1. DHCPDISCOVER:**
 
 - El cliente DHCP, al conectarse a la red, envía un mensaje broadcast denominado DHCPDISCOVER para encontrar servidores DHCP disponibles. Este mensaje contiene información como la dirección MAC del cliente y una solicitud de una dirección IP.
 
-**2. DHCPOFFER:**
+### **2. DHCPOFFER:**
 
 - El servidor DHCP recibe la solicitud y responde con un mensaje DHCPOFFER. En este mensaje, el servidor ofrece una dirección IP y otros parámetros de configuración (máscara de subred, puerta de enlace, servidor DNS, etc.). Esta oferta también es enviada como un mensaje broadcast.
 
-**3. DHCPREQUEST:**
+### **3. DHCPREQUEST:**
 
 - El cliente recibe la oferta y responde con un mensaje DHCPREQUEST, solicitando formalmente la dirección IP ofrecida. El cliente también puede solicitar la renovación de su concesión de IP con este mensaje si ya ha recibido una dirección IP anteriormente.
 
-**4. DHCPACK:**
+### **4. DHCPACK:**
 
 - Finalmente, el servidor DHCP confirma la asignación de la dirección IP enviando un mensaje DHCPACK (Acknowledgment). Este mensaje confirma al cliente que puede comenzar a utilizar la dirección IP asignada y los demás parámetros de red.
 
