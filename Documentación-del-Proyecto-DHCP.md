@@ -47,6 +47,6 @@ Control de las direcciones IP asignadas y liberadas, registrando las concesiones
 No se ha logrado implementar la funcionalidad de comunicación entre subredes usando DHCP de manera completa.
 No se ha logrado implementar la aplicación en un servidor en la nube, y el cliente se ejecutó en la misma subred que el servidor.
 
-## CONLUSIONES:
+## CONCLUSIONES:
 
 ## REFERENCIAS:
