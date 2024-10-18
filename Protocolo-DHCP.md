@@ -48,6 +48,10 @@ Cuando un cliente recibe una dirección IP a través de DHCP, el servidor tambi�
 - **Servidor DNS:** Dirección del servidor que traduce nombres de dominio en direcciones IP.
 - **Tiempo de concesión (lease time)**: Duración durante la cual el cliente puede usar la dirección IP asignada antes de que sea renovada o liberada.
 
+## Diagrama del protocolo DHCP
+
+
+
 ## Ventajas del Protocolo DHCP
 
 - Automatización de la configuración de red: DHCP elimina la necesidad de configurar manualmente direcciones IP, lo que reduce errores y ahorra tiempo.
