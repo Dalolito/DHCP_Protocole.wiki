@@ -48,7 +48,7 @@ Cuando un cliente recibe una dirección IP a través de DHCP, el servidor tambi�
 
 ## Diagrama del protocolo DHCP
 
-![Diagrama UML Protocolo DHCP]()
+![Diagrama UML Protocolo DHCP](https://github.com/Dalolito/DHCP_Protocole/blob/main/Diagrama%20documentacion%20UML.png)
 
 ## Ventajas del Protocolo DHCP
 
