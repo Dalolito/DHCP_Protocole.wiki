@@ -52,3 +52,5 @@ El Relay Agent escucha en un puerto dedicado para las solicitudes de los cliente
 - No se ha logrado implementar la aplicación en un servidor en la nube, y el cliente se ejecutó en la misma subred que el servidor.
 
 ## CONCLUSIONES:
+
+Este proyecto permitió profundizar en el protocolo DHCP y su implementación mediante la API de sockets. Se desarrolló un servidor DHCP robusto, capaz de manejar múltiples clientes y gestionar concesiones de IP de forma eficiente. La implementación del cliente permitió simular el comportamiento real de un dispositivo que solicita configuraciones de red a un servidor.
