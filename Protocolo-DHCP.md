@@ -32,6 +32,12 @@ El protocolo DHCP sigue un ciclo de cuatro fases para que el cliente obtenga una
 
 - Finalmente, el servidor DHCP confirma la asignación de la dirección IP enviando un mensaje DHCPACK (Acknowledgment). Este mensaje confirma al cliente que puede comenzar a utilizar la dirección IP asignada y los demás parámetros de red.
 
+### **5. DHCPNAK**
+
+- Si el servidor DHCP no puede asignar la dirección IP (por ejemplo, si ya está en uso), envía un mensaje DHCPNAK (Negative Acknowledgment) rechazando la solicitud. El cliente tendrá que reiniciar el proceso de descubrimiento.
+
+
+
 ## Parámetros de Configuración de Red
 
 Cuando un cliente recibe una dirección IP a través de DHCP, el servidor también puede proporcionar los siguientes parámetros importantes:
@@ -72,6 +78,10 @@ Desafíos y Limitaciones de DHCP
 **DHCPRELEASE**
 
 - Mensaje del cliente liberando la dirección IP cuando ya no la necesita o va a desconectarse.
+
+**DHCPNAK**
+
+- Respuesta negativa del servidor si no puede conceder la IP solicitada.
 
 ## Referencias
 
