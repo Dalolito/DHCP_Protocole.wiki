@@ -31,6 +31,10 @@ Se ha añadido la funcionalidad de Relay DHCP para permitir que los clientes en 
 
 El Relay Agent escucha en un puerto dedicado para las solicitudes de los clientes. Cuando recibe un mensaje, agrega su dirección IP en el campo giaddr (gateway IP address) del mensaje DHCP antes de reenviarlo al servidor. De esta manera, el servidor puede identificar la subred de origen del cliente y asignar una IP adecuada. Posteriormente, el relay recibe la respuesta del servidor y la reenvía al cliente.
 
+## Diagrama UML del proyecto
+
+![Diagrama UML Proyecto](https://github.com/Dalolito/DHCP_Protocole/blob/main/Diagrama%20UML%20Readme.png)
+
 ## ASPECTOS LOGRADOS Y NO LOGRADOS:
 
 ### Aspectos logrados:
