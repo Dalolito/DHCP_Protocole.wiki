@@ -66,7 +66,7 @@ Si se usara un socket de tipo SOCK_STREAM (TCP), sería necesario primero establ
 
 ## Diagrama UML del proyecto
 
-![Diagrama UML Proyecto]()
+![Diagrama UML Proyecto](https://github.com/Dalolito/DHCP_Protocole/blob/main/Diagrama%20UML%20readme.png)
 
 ## ASPECTOS LOGRADOS Y NO LOGRADOS:
 
