@@ -36,8 +36,6 @@ El protocolo DHCP sigue un ciclo de cuatro fases para que el cliente obtenga una
 
 - Si el servidor DHCP no puede asignar la dirección IP (por ejemplo, si ya está en uso), envía un mensaje DHCPNAK (Negative Acknowledgment) rechazando la solicitud. El cliente tendrá que reiniciar el proceso de descubrimiento.
 
-
-
 ## Parámetros de Configuración de Red
 
 Cuando un cliente recibe una dirección IP a través de DHCP, el servidor también puede proporcionar los siguientes parámetros importantes:
@@ -50,7 +48,7 @@ Cuando un cliente recibe una dirección IP a través de DHCP, el servidor tambi�
 
 ## Diagrama del protocolo DHCP
 
-![Diagrama UML Protocolo DHCP](https://github.com/Dalolito/DHCP_Protocole/blob/main/DIagrama%20UML%20Documentacion.png)
+![Diagrama UML Protocolo DHCP]()
 
 ## Ventajas del Protocolo DHCP
 
