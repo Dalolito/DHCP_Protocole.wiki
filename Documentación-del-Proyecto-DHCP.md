@@ -33,7 +33,7 @@ El Relay Agent escucha en un puerto dedicado para las solicitudes de los cliente
 
 ## Diagrama UML del proyecto
 
-![Diagrama UML Proyecto](https://github.com/Dalolito/DHCP_Protocole/blob/main/Diagrama%20documentacion%20UML1.png)
+![Diagrama UML Proyecto](https://github.com/Dalolito/DHCP_Protocole/blob/main/Diagrama%20documentacion%20UML.png)
 
 ## ASPECTOS LOGRADOS Y NO LOGRADOS:
 
