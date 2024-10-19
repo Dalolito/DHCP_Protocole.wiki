@@ -64,10 +64,6 @@ Si se usara un socket de tipo SOCK_STREAM (TCP), sería necesario primero establ
 - Orientado a conexión: DHCP, por su naturaleza, no necesita conexiones persistentes entre los clientes y el servidor. Una vez que un cliente recibe su dirección IP, la interacción con el servidor finaliza. Esto no se alinea bien con el modelo de TCP, donde las conexiones se mantienen abiertas hasta que se cierran explícitamente.
 
 
-## Diagrama UML del proyecto
-
-![Diagrama UML Proyecto](https://github.com/Dalolito/DHCP_Protocole/blob/main/Diagrama%20UML%20readme.png)
-
 ## ASPECTOS LOGRADOS Y NO LOGRADOS:
 
 ### Aspectos logrados:
