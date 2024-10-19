@@ -72,7 +72,6 @@ Si se usara un socket de tipo SOCK_STREAM (TCP), sería necesario primero establ
 
 ### Aspectos logrados:
 
-- Implementación completa del servidor DHCP en C, capaz de asignar direcciones IP dinámicamente a los clientes.
 - Manejo correcto de múltiples solicitudes de clientes simultáneos mediante el uso de sockets y concurrencia.
 - Soporte para las fases principales del protocolo DHCP: DHCPDISCOVER, DHCPOFFER, DHCPREQUEST y DHCPACK.
 - Envío de las opciones de red necesarias, como máscara de subred, puerta de enlace predeterminada, servidor DNS y nombre de dominio.
@@ -82,7 +81,6 @@ Si se usara un socket de tipo SOCK_STREAM (TCP), sería necesario primero establ
 ### Aspectos no logrados:
 
 - No se ha logrado implementar la funcionalidad de comunicación entre subredes usando DHCP de manera completa.
-- No se ha logrado implementar la aplicación en un servidor en la nube, y el cliente se ejecutó en la misma subred que el servidor.
 
 ## CONCLUSIONES:
 
