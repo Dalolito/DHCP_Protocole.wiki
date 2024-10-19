@@ -52,6 +52,8 @@ Cuando un cliente recibe una dirección IP a través de DHCP, el servidor tambi�
 
 ## Diagrama de Arquitectura de Red
 
+![Diagrama de arquitectura de red](https://github.com/Dalolito/DHCP_Protocole/blob/main/Diagrama%20de%20redes.png)
+
 Este diagrama ilustra la arquitectura de red empleada en la implementación del protocolo DHCP. La red está compuesta por varios elementos clave:
 
 - Local Network (LAN): Representa la red interna donde los clientes DHCP residen y solicitan direcciones IP. Esta red conecta los dispositivos finales con el servidor DHCP a través de un router.
