@@ -50,6 +50,19 @@ Cuando un cliente recibe una dirección IP a través de DHCP, el servidor tambi�
 
 ![Diagrama UML Protocolo DHCP](https://github.com/Dalolito/DHCP_Protocole/blob/main/Diagrama%20documentacion%20UML.png)
 
+## Diagrama de Arquitectura de Red
+
+Este diagrama ilustra la arquitectura de red empleada en la implementación del protocolo DHCP. La red está compuesta por varios elementos clave:
+
+- Local Network (LAN): Representa la red interna donde los clientes DHCP residen y solicitan direcciones IP. Esta red conecta los dispositivos finales con el servidor DHCP a través de un router.
+- Router: Actúa como un puente entre la LAN y el servidor DHCP o el agente relay. Redirige las solicitudes de los clientes hacia el servidor o el relay correspondiente.
+- Firewall: Protege la red y regula el tráfico entre la red interna y externa. Filtra las solicitudes DHCP para garantizar la seguridad de las comunicaciones.
+- DHCP Relay: Facilita la comunicación entre clientes en subredes diferentes y el servidor DHCP, reenviando las solicitudes desde los clientes hacia el servidor.
+- Servidor DHCP: Asigna direcciones IP y otras configuraciones de red a los clientes que lo solicitan mediante DHCPDISCOVER, DHCPOFFER, DHCPREQUEST y DHCPACK.
+- External Network (WAN): Representa la conexión externa que podría estar fuera del control de la red local, pero sigue siendo necesaria para la comunicación de red en un entorno más amplio.
+
+
+
 ## Ventajas del Protocolo DHCP
 
 - Automatización de la configuración de red: DHCP elimina la necesidad de configurar manualmente direcciones IP, lo que reduce errores y ahorra tiempo.
